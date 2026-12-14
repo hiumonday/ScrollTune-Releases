@@ -2,7 +2,7 @@
 
 Reverse your mouse wheel and keep natural trackpad gestures. ScrollTune runs in the macOS menu bar and lets you switch horizontal and vertical scrolling independently.
 
-[Website](https://scrolltune.web.app) · [Downloads and release notes](https://github.com/hiumonday/ScrollTune-Releases/releases)
+[Website](https://scrolltune.web.app) · [Star ScrollTune on GitHub](https://github.com/hiumonday/ScrollTune) · [Report an issue](https://github.com/hiumonday/ScrollTune/issues/new/choose) · [Downloads and release notes](https://github.com/hiumonday/ScrollTune-Releases/releases)
 
 ## Installation
 
